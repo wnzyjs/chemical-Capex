@@ -1,0 +1,13 @@
+Upload the contents of this folder to a new GitHub repository.
+
+Required files:
+- index.html
+- .nojekyll
+- .github/workflows/deploy-pages.yml
+- README.md
+
+After upload:
+1. Ensure branch name is main
+2. Go to GitHub Settings > Pages
+3. Set Source = GitHub Actions
+4. Wait for deployment in Actions
